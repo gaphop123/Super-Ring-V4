@@ -392,13 +392,17 @@ IncreaseRadius.MouseButton1Click:Connect(function()
 end)
 
 -- Get player thumbnail
+local Players = game:GetService("Players")
+local StarterGui = game:GetService("StarterGui")
+
 local userId = Players:GetUserIdFromNameAsync("roblox820kchg")
 local thumbType = Enum.ThumbnailType.HeadShot
 local thumbSize = Enum.ThumbnailSize.Size420x420
+
 local content, isReady = Players:GetUserThumbnailAsync(userId, thumbType, thumbSize)
 
 StarterGui:SetCore("SendNotification", {
-    Title = "Super ring parts V4 by Gaphop",
+    Title = "Super Ring Parts V4 by Gaphop",
     Text = "Enjoy!",
     Icon = content,
     Duration = 5
